@@ -1,0 +1,106 @@
+/* Reset and global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background-color: #fcfcfc;
+    color: #1a1a1a;
+    padding: 3rem 10%;
+}
+
+/* Header */
+header .logo {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #002b5b; /* Dark blue from logo */
+    margin-bottom: 3rem;
+    letter-spacing: 1px;
+}
+
+/* Hero section */
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 4rem;
+    color: #002b5b;
+    line-height: 1.2;
+}
+
+.hero .highlight {
+    color: #0088cc; /* Teal/Blue from logo icon */
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+
+.card {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 8px;
+    margin-right: 1.5rem;
+    object-fit: cover;
+}
+
+.card .description {
+    flex: 1;
+}
+
+.card h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #002b5b;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    margin-top: 5rem;
+    text-align: center;
+    border-top: 1px solid #eee;
+    padding-top: 2rem;
+}
+
+footer a {
+    color: #0088cc;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
